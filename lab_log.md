@@ -78,3 +78,46 @@ This caused me to investigate and I found that when all rebels were spinning tog
 ### Observation
 1. Somehow today I saw that 10% rebels actually made the simulation collapse more than even 90%, as I have described the phenomena which occurs above.
 2. I managed to visualize the simulation to make it easy to understand.
+
+# Simulation Log
+**Date:** November 30th, 2026  
+**Notes:** Today, I have finsihed the physics simulation code and have now moved to rapid testing, to help create my hypothesis of how fast, how many non-conforming agents are able to collapse the simulation.
+
+---
+
+### Parameters
+- **N:** `100`
+- **L:** `10.0`
+- **V:** `0.1`
+- **R:** `1.0`
+- **noise:** `0.2`
+- **wake_up_frame:** `150`
+- **rebel_fraction:** `0.60`
+- **spin_rate:** `0.2`
+### Batch and Archetype settings:
+- **animation_enabled** = `False`
+- **runs** = `200`
+- **rebel_mix**: `{`
+    `"sync_spin": 0.0,`
+    `"random_spin": 1.0,`
+    `"straight": 0.0,`
+`}`
+
+---
+
+### Observation
+1. In my small observation today I saw that 60% had near instant collapses now that I had also added multiple types of rebels, i.e. only going straight and spinning at different speeds.
+2. I added new variables to allow rapid testing.
+3. This is a test I did with 60% rebels:
+
+**Output:**
+
+> Runs: 200 | Rebel Fraction: 0.60
+
+> Collapse Rate: 100.0% (200/200)
+
+> Avg Frames Survived (max 250): 7.87 +/- 1.51
+
+> Avg Time to Collapse (collapsed runs): 7.87 +/- 1.51
+
+>Avg Collapse Speed (1/duration): 0.1304 frames^-1
