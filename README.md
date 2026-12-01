@@ -1,7 +1,7 @@
 # Swarm Alignment Collapse
 ## Studying Active Matter & Adversarial Vicsek Swarms
 
-[![DOI](https://shields.io)](https://doi.org)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24723729-blue.svg)](https://doi.org/10.5281/zenodo.24723729)
 
 A 2D Vicsek active-matter simulation studying how non-conforming "rebel" agents disrupt or reshape emergent flock alignment after a delayed wake-up trigger (`wake_up_frame = 150`).
 
